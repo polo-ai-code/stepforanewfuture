@@ -1,11 +1,9 @@
-# Mi primer programa en Python
+# Mi primer programa Python
 nombre = input("¿Como te llamas?")
-print("¡Hola,", nombre, "!Bienvenido a mi viaje en la IA.")
+print("¡Hola,", nombre, "! Bienvenido a mi viaje en la IA.")
 edad = input("¿Cuantos años tienes? ")
-      edad_numero = int(edad)
-
-      if edad_numero >= 18:
-       print("Eres mayor de edad.
-      ¡Listo para comerte el mundo!")
-      else:
-       print("Eres menor de edad, pero nunca es tarde para aprender.")
+edad_numero = int(edad)
+if edad_numero >= 18:
+      print("Eres mayor de edad. ¡Listo para comerte el mundo!")
+else:
+      print("Eres menor de edad pero nunca  es tarde para aprender.")
