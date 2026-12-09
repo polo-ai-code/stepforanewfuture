@@ -1,7 +1,6 @@
 # Mi primer programa en Python
 nombre = input("¿Como te llamas?")
-print("¡Hola,", nombre, "!")
-      Bienvenido a mi viaje en la IA.")
+print("¡Hola,", nombre, "!Bienvenido a mi viaje en la IA.")
 
       edad = input("¿Cuantos años tienes?")
 
